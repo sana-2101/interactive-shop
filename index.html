@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172d29">
+  <meta name="description" content="فروشگاه تعاملی قصابی و لبنیاتی؛ انتخاب کن، سفارش بده و خریدت را ببین.">
+  <title>بازارچه | قصابی و لبنیاتی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="portrait-warning"><div class="rotate-icon">↻</div><strong>فروشگاه در حالت افقی بهتر دیده می‌شود</strong><span>لطفاً گوشی‌ات را بچرخان.</span></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="خانه"><span class="brand-mark">✿</span><span><b id="shop-name">بازارچه</b><small id="shop-tagline">تازه، خوشمزه، دوست‌داشتنی</small></span></a>
+      <div class="top-actions">
+        <span class="open-status"><i></i> امروز بازیم</span>
+        <button class="icon-button" id="sound-toggle" aria-label="صدا">♪</button>
+        <button class="cart-button" id="open-cart"><span>سبد خرید</span><b id="cart-count">۰</b></button>
+      </div>
+    </header>
+
+    <section class="welcome-row">
+      <div><p class="eyebrow">به فروشگاه ما خوش اومدی</p><h1 id="welcome-title">چی برات آماده کنیم؟</h1><p class="welcome-copy">از قصابی یا لبنیاتی خرید کن؛ همه‌چیز تازه و با عشق آماده می‌شه.</p></div>
+      <div class="welcome-sticker">🥬<span>تازه و روز</span></div>
+    </section>
+
+    <nav class="store-tabs" aria-label="بخش‌های فروشگاه">
+      <button class="store-tab active" data-store="butcher"><span class="tab-emoji">🥩</span><span><b>قصابی</b><small>گوشت تازه</small></span><span class="tab-arrow">←</span></button>
+      <button class="store-tab" data-store="dairy"><span class="tab-emoji">🥛</span><span><b>لبنیاتی</b><small>محصولات محلی</small></span><span class="tab-arrow">←</span></button>
+    </nav>
+
+    <section class="shop-floor">
+      <div class="scene-heading"><div><span class="scene-kicker" id="scene-kicker">بخش اول · قصابی</span><h2 id="scene-title">قصابی آقا قصاب</h2></div><div class="scene-hint">برای انتخاب، روی محصولات بزن</div></div>
+      <div class="scene" id="scene">
+        <div class="scene-window"><div class="window-sun"></div><div class="window-line"></div><span>FRESH EVERY DAY</span></div>
+        <div class="wall-clock">◷</div>
+        <div class="shelf shelf-back"></div>
+        <div class="shopkeeper-area"><div class="speech-bubble" id="speech-bubble">سلام! خوش اومدی، چی میل داری؟</div><div class="shopkeeper"><div class="shopkeeper-hat"></div><div class="shopkeeper-face"><i class="eye eye-one"></i><i class="eye eye-two"></i><span class="moustache">〰</span><b class="smile"></b></div><div class="shopkeeper-body"><span>قصاب مهربون</span></div></div></div>
+        <div class="display-counter"><div class="counter-top"></div><div class="counter-front"><span>بازارچه</span><small>با عشق انتخاب کن</small></div></div>
+        <div class="fridge" id="product-fridge"><div class="fridge-label" id="fridge-label">تازه‌های امروز</div><div class="fridge-products" id="product-grid"></div></div>
+        <div class="floor-tile"></div>
+        <div class="scene-cat">🐈</div>
+        <div class="scene-sign" id="scene-sign">🥩 قصابی</div>
+      </div>
+      <div class="scene-footer"><span>✦ کیفیت خوب، انتخاب خوب</span><span>محصولات رو انتخاب کن تا روی تخته ثبت بشن</span></div>
+    </section>
+
+    <section class="workbench">
+      <div class="chalkboard">
+        <div class="board-title"><span>✎</span> سفارش‌های تو</div>
+        <div id="board-items" class="board-items"><p class="board-empty">هنوز چیزی انتخاب نکردی...</p></div>
+        <div class="board-total"><span>جمع کل</span><strong id="board-total">۰ تومان</strong></div>
+      </div>
+      <div class="scale-card">
+        <div class="scale-top"><span>⚖️ ترازوی فروشگاه</span><small id="scale-status">آماده‌ی وزن‌کشی</small></div>
+        <div class="scale-screen"><strong id="scale-weight">۰٫۰۰۰</strong><small>کیلوگرم</small></div>
+        <div class="scale-plate"></div>
+        <div class="scale-price"><span>مبلغ این انتخاب</span><b id="scale-price">۰ تومان</b></div>
+      </div>
+      <div class="butcher-note"><div class="note-avatar">👨🏻‍🍳</div><div><b>یه پیشنهاد از طرف ما</b><p id="keeper-tip">هر محصولی رو خواستی انتخاب کن؛ بقیه‌ش با ما!</p></div></div>
+    </section>
+
+    <footer class="footer"><span>ساخته‌شده با ❤️ برای خریدی شیرین‌تر</span><button id="exit-button">خروج از فروشگاه ↗</button></footer>
+  </main>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="بستن">×</button>
+      <div id="modal-content"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
